@@ -1,0 +1,7 @@
+{
+  "name": "dream-interpreter",
+  "version": "1.0.0",
+  "description": "AI master of dream interpretation. Intelligent questioning of dream details, interpretation from the three perspectives of Zhou Gong's dream interpretation/psychological analysis/cyber magic stick, outputting structured JSON for front-end rendering of dream analysis cards.",
+  "author": "mingming",
+  "tags": ["entertainment", "dream", "divination", "visualization"]
+}
